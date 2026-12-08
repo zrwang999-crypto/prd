@@ -21,7 +21,7 @@ const MARK = '<svg class="x" viewBox="116 93 657 724"><polygon fill="currentColo
 // GitHub Pages 只能托管静态文件；演示版使用浏览器本地数据，正式版仍由 server.js 提供 API。
 const DEMO_MODE = true;
 const demoNow = new Date().toISOString();
-const DEMO_PROJECT = { id: 1, name: 'XKAH Pro 2 · 硬件新品开发', desc: '下一代智能硬件产品研发协作空间', template: 'npd', stage: 'DVT', docDone: 7, docTotal: 10, updatedAt: demoNow };
+const DEMO_PROJECT = { id: 1, name: 'XKAH Pro 2 · 硬件新品开发', desc: '下一代智能硬件产品研发协作空间', template: 'npd', stage: 'DVT', docDone: 5, docTotal: 9, updatedAt: demoNow };
 const DEMO_CATALOGS = [
   { id: 1, parentId: 0, name: '01 · 概念与立项', sort: 1 },
   { id: 2, parentId: 0, name: '02 · 设计开发', sort: 2 },
